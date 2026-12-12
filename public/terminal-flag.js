@@ -1,0 +1,1 @@
+window.TERMINAL=1;

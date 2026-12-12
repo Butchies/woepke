@@ -1,0 +1,1 @@
+{ "name": "woepke-portal", "version": "1.0.0", "private": true, "description": "Wöpke Catering: Webseite, Vorbestellung, Admin und Ausgabe-Terminal", "scripts": { "start": "node server.js" }, "engines": { "node": ">=22.13" } }

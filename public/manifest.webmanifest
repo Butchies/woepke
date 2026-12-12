@@ -1,0 +1,17 @@
+{
+  "name": "Wöpke Catering – Kantine",
+  "short_name": "Wöpke",
+  "description": "Essen vorbestellen, QR-Code und PIN für die Ausgabe",
+  "lang": "de",
+  "start_url": "/?app=1#plan",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2b2d31",
+  "theme_color": "#f26a1b",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
